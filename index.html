@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نورالهدی | سوره یَس</title>
+
+    <meta name="description" content="قرائت و مطالعه سوره مبارکه یس همراه با متن عربی و ترجمه فارسی در مجموعه قرآنی نورالهدی.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <div class="intro-card" id="introCard">
+    <h1>نورالهدی</h1>
+    <p>سوره یَس</p>
+    <p>با نور قرآن، در مسیر هدایت</p>
+    <div class="intro-line"></div>
+    <p>طراح سایت: تیم نورالهدی</p>
+    <p>ارتباط با ما: واتساپ</p>
+    <p class="phone">09363526501</p>
+</div>
+
+   <main>
+    <h1>سوره یَس</h1>
+     
+     <button class="search-btn" onclick="openSearch()">
+    🔍
+</button>
+
+    <button class="collection-btn" onclick="openCollection()">
+        مجموعه قرآنی نورالهدی
+    </button>
+
+    <div id="surahContent"></div>
+</main>
+  
+  <div class="collection-overlay" id="collectionOverlay">
+
+    <div class="collection-window">
+
+        <h2>مجموعه قرآنی نورالهدی</h2>
+
+    <button onclick="window.location.href='https://shafinoori29-afk.github.io/Ayut-Alkursi/'">
+    آیت‌الکرسی
+</button>
+
+<button onclick="window.location.href='https://shafinoori29-afk.github.io/Chaharqol/'">
+    چهار قُل
+</button>
+
+       <button class="close-collection" onclick="closeCollection()">
+    ×
+</button>
+
+    </div>
+
+</div>
+  
+  <button class="top-btn" onclick="goToTop()">
+    ↑
+</button>
+
+<button class="bottom-btn" onclick="goToBottom()">
+    ↓
+</button>
+  
+  <div class="search-overlay" id="searchOverlay">
+
+    <div class="search-window">
+
+        <h2>جست‌وجوی آیه</h2>
+
+        <input
+            type="number"
+            id="verseNumber"
+            placeholder="شماره آیه را وارد کن"
+            min="1"
+            max="83"
+        >
+
+        <button onclick="findVerse()">
+            جست‌وجو
+        </button>
+      
+      <p class="search-error" id="searchError"></p>
+
+        <button class="search-close" onclick="closeSearch()">
+            ×
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
